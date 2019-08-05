@@ -39,7 +39,6 @@ Use the **sidebar on the right** to navigate through the Wiki.
 
 ### Price
 
-* Movidius : 80$ (amazon.com)
 * Tarot Ironman 650: 105$ (Robotshop)
 * Pixhawk : 280$ (Robotshop)
 * mv_bluefox mlc200w(with lens): 500$ approx (our quotation price)
@@ -57,7 +56,7 @@ Use the **sidebar on the right** to navigate through the Wiki.
 **The total price is**: 3400$ approx (with XSENS)
 
 ### Alternate harware possibility
-
+* Xsens can be replaced with any other IMU which can generate trigger outputs for CAM-IMU synchronization as explained [here](https://github.com/gajena/roc_the_saviour/wiki/Visual-Inertial-Sensor-Unit)
 ### ToDo
 - [ ] safety checks
 - [ ] Every package details(with available alternatives) + movidius also
