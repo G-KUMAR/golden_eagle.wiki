@@ -33,7 +33,7 @@ Use the **sidebar on the right** to navigate through the Wiki.
 * Dense Monocular Reconstruction:
   * [Depth map to 3D Occupancy](https://www.youtube.com/watch?v=3RyNHzqCjOM)
 * Obstacle Avoidance: 
- * [Dynamic Trajectory Generation](https://www.youtube.com/watch?v=w2a-wZNqYQI&feature=youtu.be)
+  * [Dynamic Trajectory Generation](https://www.youtube.com/watch?v=w2a-wZNqYQI&feature=youtu.be)
 * Indoor Exploration:
   * [Complete Autonomous Exploration](https://www.youtube.com/watch?v=veOw1BXktp8&t=218s)
 
@@ -56,11 +56,9 @@ Use the **sidebar on the right** to navigate through the Wiki.
 
 **The total price is**: 3400$ approx (with XSENS)
 
+### Alternate harware possibility
 
 ### ToDo
 - [ ] safety checks
 - [ ] Every package details(with available alternatives) + movidius also
-- [ ] Alternate harware possibility
-- [ ] 3-D CAD models
-- [ ] Price List
-- [ ] Assembly explanation + images
+- [ ] Assembly explanation
