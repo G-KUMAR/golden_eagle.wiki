@@ -1,5 +1,5 @@
 # Home
-Welcome to the **gajena/[roc](https://en.wikipedia.org/wiki/Roc_(mythology))_the_saviour** wiki!
+Welcome to the **G-KUMAR/golden_eagle** wiki!
 >
 ![the_roc](https://raw.githubusercontent.com/gajena/roc_the_saviour/master/docs/images/the_roc.JPG?token=AbrVRd6CtchEIvMmlt8P5ItqvAPBSOmXks5bZ28cwA%3D%3D)  
 ## Brief description
@@ -8,7 +8,7 @@ This repository presents an open source cost-effective visual inertial navigatio
 
 We wish to hear your feedback in order to improve this project and fix some possible bugs. Please let us know about your developments!
 
-Use the sidebar on the right to navigate through the Wiki.  
+Use the **sidebar on the right** to navigate through the Wiki.  
 
 ### Labeled Images
 
@@ -23,6 +23,19 @@ Use the sidebar on the right to navigate through the Wiki.
 ### 3D Cad models
 
 [Link to cad models](https://github.com/Pravin854/The_roc---Images/blob/master/CAD%20models-20180822T200748Z-001.zip)
+
+
+### Videos Links:
+* Pick and fly:
+  * [Manual Flight 1](https://www.youtube.com/watch?v=tiy5NwdVbCc)
+  * [Manual Flight 2](https://www.youtube.com/watch?v=EWqT8xUMPsQ)
+  * [Completely Autonomous Flight](https://www.youtube.com/watch?v=WOCUoD3dMKc)
+* Dense Monocular Reconstruction:
+  * [Depth map to 3D Occupancy](https://www.youtube.com/watch?v=3RyNHzqCjOM)
+* Obstacle Avoidance: 
+ * [Dynamic Trajectory Generation](https://www.youtube.com/watch?v=w2a-wZNqYQI&feature=youtu.be)
+* Indoor Exploration:
+  * [Complete Autonomous Exploration](https://www.youtube.com/watch?v=veOw1BXktp8&t=218s)
 
 ### Price
 
@@ -43,8 +56,8 @@ Use the sidebar on the right to navigate through the Wiki.
 
 **The total price is**: 3400$ approx (with XSENS)
 
+
 ### ToDo
-- [ ] Videos Links ( pick and fly + outdoor + indoor exploration + failure recovery + dense reconstruction )
 - [ ] safety checks
 - [ ] Every package details(with available alternatives) + movidius also
 - [ ] Alternate harware possibility
