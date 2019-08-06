@@ -5,7 +5,7 @@
 * [Open Hand Gripper](https://github.com/G-KUMAR/golden_eagle/wiki/Open-Hand-Gripper)
 * [PX4 Firmware Build](https://github.com/G-KUMAR/golden_eagle/wiki/PX4-Firmware-Build)
 * [PX4 Toolchain Installations](https://github.com/G-KUMAR/golden_eagle/wiki/PX4-Toolchain-installation)
-* [Calibration Tool](https://github.com/ethz-asl/kalibr/wiki)
+* [Calibration Tools](https://github.com/ethz-asl/kalibr/wiki)
 * [Software Stack](https://github.com/G-KUMAR/golden_eagle/wiki/Software-Requirements)
 * [Running the Pipeline](https://github.com/G-KUMAR/golden_eagle/wiki/Running_program)
 * [System Pipeline](https://github.com/G-KUMAR/golden_eagle/wiki/System_Architecture)
