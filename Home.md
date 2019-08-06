@@ -58,7 +58,7 @@ Use the **sidebar on the right** to navigate through the Wiki.
 ### Alternate harware possibility
 * Xsens can be replaced with any other IMU which can generate trigger outputs for CAM-IMU synchronization as explained [here](https://github.com/gajena/roc_the_saviour/wiki/Visual-Inertial-Sensor-Unit)
 * Any other gripper design can be chosen from other [options](https://www.eng.yale.edu/grablab/openhand/model_t.html)
-* mv_bluefox can be replaced with any other camera which can accept trigger inputs.
+* mv_bluefox can be replaced with any [other camera](https://github.com/G-KUMAR/golden_eagle/wiki/Global-Shutter-Cameras) which can accept trigger inputs.
 
 ### ToDo
 - [ ] safety checks
