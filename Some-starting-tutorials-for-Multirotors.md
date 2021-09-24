@@ -5,20 +5,9 @@
  * [Taranis X9D plus Tutorial: ](https://www.youtube.com/playlist?list=PLiYYhnH4BhI_F19riYiKPigp8vkN67AN1)
  * [About all the Ground Control Stations(GCS):]( http://ardupilot.org/copter/docs/common-choosing-a-ground-station.html)
 ### Some Blogs to refer:
- *[Blog 1](https://dojofordrones.com/build-a-drone/ )
- *[Blog 2](https://www.mydronelab.com/blog/how-to-build-a-drone.html )
- *[Blog 3](https://dronenodes.com/how-to-build-a-drone/ )
+ * [Blog 1](https://dojofordrones.com/build-a-drone/ )
+ * [Blog 2](https://www.mydronelab.com/blog/how-to-build-a-drone.html )
+ * [Blog 3](https://dronenodes.com/how-to-build-a-drone/ )
  
- 
-
- 
-
- 
-
-
-
-
-
-
-Autonomous Exploration code: https://github.com/TimboKZ/caltech_samaritan
+ * [Autonomous Exploration code:](https://github.com/TimboKZ/caltech_samaritan)
  
