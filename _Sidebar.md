@@ -10,3 +10,4 @@
 * [Running the Pipeline](https://github.com/G-KUMAR/golden_eagle/wiki/Running_program)
 * [System Pipeline](https://github.com/G-KUMAR/golden_eagle/wiki/System_Architecture)
 * [Visual Inertial Setup](https://github.com/G-KUMAR/golden_eagle/wiki/Visual-Inertial-Sensor-Unit)
+* [Drone Building Tutorial and Resourses](https://github.com/G-KUMAR/golden_eagle/wiki/Visual-Inertial-Sensor-Unit)
